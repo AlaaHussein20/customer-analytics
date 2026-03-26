@@ -1,0 +1,101 @@
+Patient_ID,Age,Gender,Blood_Pressure,Cholesterol,BMI,Smoker,Diagnosis,Admission_Date,Notes,Age_bin,Blood_Pressure_bin,Cholesterol_bin
+P1000,55.0,FEMALE,120.0,226.75,35.4,Yes,Heart Disease,2023-12-27,Follow-up required,High,Low,Medium
+P1001,65.0,Male,150.0,180.0,27.8,Yes,Diabetes,2023-01-01,Follow-up required,High,High,Low
+P1002,45.0,Male,120.0,220.0,22.5,No,Diabetes,2023-12-14,Follow-up required,Medium,Low,Low
+P1003,65.0,Male,137.09302325581396,180.0,35.4,No,Diabetes,2023-07-09,Follow-up required,High,Medium,Low
+P1004,65.0,Male,120.0,300.0,40.1,Yes,Diabetes,2023-07-10,Follow-up required,High,Low,High
+P1005,35.0,Female,130.0,200.0,35.4,N,Heart Disease,2023-11-08,Follow-up required,Low,Low,Low
+P1006,45.0,MALE,150.0,226.75,22.5,No,Diabetes,2023-04-27,Follow-up required,Medium,High,Medium
+P1007,45.0,MALE,150.0,200.0,32.228750000000005,N,Diabetes,2023-05-14,Checkup due,Medium,High,Low
+P1008,45.0,Male,137.09302325581396,200.0,32.228750000000005,No,Diabetes,2023-02-27,Follow-up required,Medium,Medium,Low
+P1009,65.0,MALE,130.0,226.75,35.4,No,Diabetes,2023-02-13,Checkup due,High,Low,Medium
+P1010,55.0,MALE,140.0,220.0,30.0,Y,Diabetes,2023-06-22,Checkup due,High,Medium,Low
+P1011,45.0,Male,120.0,300.0,35.4,No,Diabetes,2023-06-09,Follow-up required,Medium,Low,High
+P1012,47.16867469879518,MALE,160.0,180.0,27.8,Yes,Diabetes,2023-06-22,Follow-up required,Medium,High,Low
+P1013,65.0,FEMALE,120.0,250.0,27.8,Yes,Diabetes,2023-11-13,Follow-up required,High,Low,Medium
+P1014,35.0,male,120.0,180.0,32.228750000000005,Yes,Diabetes,2023-10-30,Pending,Low,Low,Low
+P1015,55.0,male,140.0,250.0,30.0,N,Diabetes,2023-05-29,Checkup due,High,Medium,Medium
+P1016,47.16867469879518,Male,120.0,180.0,22.5,No,Diabetes,2023-03-21,Checkup due,Medium,Low,Low
+P1017,47.16867469879518,Female,130.0,226.75,27.8,Yes,Diabetes,2023-08-01,Follow-up required,Medium,Low,Medium
+P1018,35.0,Male,130.0,300.0,32.228750000000005,N,Diabetes,2023-07-22,Pending,Low,Low,High
+P1019,55.0,Female,150.0,250.0,40.1,Y,Diabetes,2023-09-09,Follow-up required,High,High,Medium
+P1020,65.0,male,137.09302325581396,220.0,32.228750000000005,N,Diabetes,2023-08-17,Follow-up required,High,Medium,Low
+P1021,25.0,Male,160.0,180.0,27.8,N,Diabetes,2023-06-13,Follow-up required,Low,High,Low
+P1022,55.0,Male,120.0,180.0,27.8,No,Diabetes,2023-08-15,Follow-up required,High,Low,Low
+P1023,35.0,FEMALE,120.0,250.0,32.228750000000005,Y,Diabetes,2023-05-27,Follow-up required,Low,Low,Medium
+P1024,47.16867469879518,MALE,140.0,220.0,22.5,N,Heart Disease,2023-01-20,Follow-up required,Medium,Medium,Low
+P1025,65.0,Female,137.09302325581396,220.0,35.4,Yes,Heart Disease,2023-02-16,Pending,High,Medium,Low
+P1026,55.0,Male,130.0,226.75,27.8,Yes,Diabetes,2023-08-21,Checkup due,High,Low,Medium
+P1027,25.0,MALE,160.0,226.75,32.228750000000005,Yes,Heart Disease,2023-11-01,Pending,Low,High,Medium
+P1028,25.0,MALE,150.0,226.75,32.228750000000005,Y,Diabetes,2023-01-14,Follow-up required,Low,High,Medium
+P1029,45.0,Male,130.0,226.75,30.0,Y,Heart Disease,2023-05-23,Follow-up required,Medium,Low,Medium
+P1030,45.0,MALE,137.09302325581396,226.75,35.4,Yes,Diabetes,2023-01-01,Checkup due,Medium,Medium,Medium
+P1031,35.0,FEMALE,150.0,226.75,40.1,N,Diabetes,2023-02-23,Checkup due,Low,High,Medium
+P1032,55.0,Male,140.0,300.0,22.5,Y,Diabetes,2023-09-16,Follow-up required,High,Medium,High
+P1033,55.0,MALE,140.0,220.0,40.1,Yes,Diabetes,2023-05-24,Follow-up required,High,Medium,Low
+P1034,47.16867469879518,Male,120.0,226.75,35.4,Yes,Diabetes,2023-01-12,Follow-up required,Medium,Low,Medium
+P1035,47.16867469879518,FEMALE,137.09302325581396,220.0,35.4,No,Diabetes,2023-11-26,Follow-up required,Medium,Medium,Low
+P1036,47.16867469879518,male,160.0,220.0,35.4,Y,Heart Disease,2023-08-12,Follow-up required,Medium,High,Low
+P1037,45.0,Male,150.0,200.0,40.1,N,Diabetes,2023-09-29,Pending,Medium,High,Low
+P1038,55.0,MALE,130.0,300.0,35.4,Yes,Diabetes,2023-12-24,Follow-up required,High,Low,High
+P1039,55.0,Male,137.09302325581396,226.75,32.228750000000005,Yes,Diabetes,2023-06-05,Follow-up required,High,Medium,Medium
+P1040,25.0,male,137.09302325581396,180.0,40.1,N,Heart Disease,2023-01-08,Follow-up required,Low,Medium,Low
+P1041,45.0,male,140.0,250.0,35.4,No,Heart Disease,2023-05-02,Follow-up required,Medium,Medium,Medium
+P1042,65.0,Female,120.0,180.0,32.228750000000005,Yes,Diabetes,2023-12-14,Follow-up required,High,Low,Low
+P1043,45.0,FEMALE,120.0,300.0,30.0,Y,Diabetes,2023-06-13,Follow-up required,Medium,Low,High
+P1044,65.0,MALE,150.0,250.0,35.4,No,Diabetes,2023-03-31,Follow-up required,High,High,Medium
+P1045,25.0,Male,140.0,300.0,40.1,Y,Heart Disease,2023-05-16,Pending,Low,Medium,High
+P1046,35.0,Female,137.09302325581396,220.0,27.8,Yes,Diabetes,2023-07-05,Checkup due,Low,Medium,Low
+P1047,55.0,FEMALE,160.0,250.0,35.4,No,Heart Disease,2023-11-12,Checkup due,High,High,Medium
+P1048,25.0,Female,140.0,220.0,27.8,Yes,Diabetes,2023-06-27,Pending,Low,Medium,Low
+P1049,55.0,Male,150.0,180.0,32.228750000000005,No,Diabetes,2023-01-28,Follow-up required,High,High,Low
+P1050,47.16867469879518,FEMALE,150.0,180.0,30.0,No,Heart Disease,2023-08-08,Follow-up required,Medium,High,Low
+P1051,35.0,FEMALE,140.0,250.0,22.5,No,Diabetes,2023-12-23,Checkup due,Low,Medium,Medium
+P1052,35.0,MALE,150.0,250.0,30.0,No,Heart Disease,2023-02-10,Follow-up required,Low,High,Medium
+P1053,25.0,FEMALE,140.0,226.75,35.4,Y,Diabetes,2023-08-16,Follow-up required,Low,Medium,Medium
+P1054,35.0,Female,130.0,300.0,27.8,Yes,Heart Disease,2023-07-11,Pending,Low,Low,High
+P1055,65.0,FEMALE,140.0,226.75,27.8,N,Heart Disease,2023-05-25,Follow-up required,High,Medium,Medium
+P1056,35.0,MALE,140.0,300.0,40.1,No,Diabetes,2023-07-20,Checkup due,Low,Medium,High
+P1057,55.0,MALE,150.0,226.75,27.8,Yes,Diabetes,2023-07-31,Follow-up required,High,High,Medium
+P1058,55.0,Male,150.0,220.0,40.1,No,Diabetes,2023-08-08,Checkup due,High,High,Low
+P1059,55.0,Female,120.0,250.0,32.228750000000005,Yes,Heart Disease,2023-08-28,Pending,High,Low,Medium
+P1060,55.0,male,120.0,180.0,22.5,Y,Diabetes,2023-02-15,Pending,High,Low,Low
+P1061,65.0,male,130.0,300.0,35.4,Yes,Diabetes,2023-02-04,Follow-up required,High,Low,High
+P1062,45.0,FEMALE,120.0,300.0,40.1,N,Diabetes,2023-09-10,Follow-up required,Medium,Low,High
+P1063,47.16867469879518,Male,140.0,180.0,22.5,Yes,Diabetes,2023-03-23,Follow-up required,Medium,Medium,Low
+P1064,25.0,Male,150.0,226.75,27.8,Yes,Diabetes,2023-09-13,Follow-up required,Low,High,Medium
+P1065,55.0,FEMALE,120.0,300.0,27.8,Yes,Heart Disease,2023-07-16,Follow-up required,High,Low,High
+P1066,35.0,Male,120.0,220.0,22.5,Yes,Diabetes,2023-10-30,Follow-up required,Low,Low,Low
+P1067,55.0,Female,130.0,250.0,27.8,N,Diabetes,2023-01-10,Follow-up required,High,Low,Medium
+P1068,35.0,Female,137.09302325581396,180.0,32.228750000000005,No,Diabetes,2023-11-08,Follow-up required,Low,Medium,Low
+P1069,47.16867469879518,Female,130.0,250.0,32.228750000000005,Yes,Diabetes,2023-10-13,Follow-up required,Medium,Low,Medium
+P1070,47.16867469879518,Female,140.0,300.0,22.5,Yes,Diabetes,2023-08-30,Checkup due,Medium,Medium,High
+P1071,47.16867469879518,Female,150.0,300.0,40.1,Y,Diabetes,2023-09-08,Follow-up required,Medium,High,High
+P1072,35.0,Male,130.0,180.0,40.1,Yes,Diabetes,2023-12-31,Pending,Low,Low,Low
+P1073,55.0,Male,120.0,220.0,22.5,Y,Diabetes,2023-01-05,Pending,High,Low,Low
+P1074,47.16867469879518,MALE,150.0,200.0,40.1,N,Heart Disease,2023-04-29,Checkup due,Medium,High,Low
+P1075,65.0,male,150.0,180.0,40.1,No,Diabetes,2023-10-16,Follow-up required,High,High,Low
+P1076,35.0,Female,120.0,200.0,32.228750000000005,Yes,Diabetes,2023-03-06,Follow-up required,Low,Low,Low
+P1077,35.0,Male,130.0,226.75,40.1,Yes,Diabetes,2023-05-26,Follow-up required,Low,Low,Medium
+P1078,55.0,Male,120.0,200.0,30.0,N,Diabetes,2023-08-12,Follow-up required,High,Low,Low
+P1079,35.0,Male,137.09302325581396,220.0,35.4,Yes,Diabetes,2023-08-27,Follow-up required,Low,Medium,Low
+P1080,35.0,Male,150.0,226.75,27.8,Yes,Heart Disease,2023-06-26,Follow-up required,Low,High,Medium
+P1081,47.16867469879518,Male,160.0,200.0,30.0,Yes,Diabetes,2023-09-24,Follow-up required,Medium,High,Low
+P1082,55.0,MALE,160.0,226.75,40.1,Y,Diabetes,2023-12-07,Follow-up required,High,High,Medium
+P1083,47.16867469879518,Male,140.0,200.0,32.228750000000005,Yes,Heart Disease,2023-10-09,Follow-up required,Medium,Medium,Low
+P1084,47.16867469879518,Male,120.0,220.0,22.5,Yes,Heart Disease,2023-03-04,Follow-up required,Medium,Low,Low
+P1085,55.0,Female,120.0,200.0,40.1,Yes,Diabetes,2023-08-05,Follow-up required,High,Low,Low
+P1086,25.0,FEMALE,140.0,200.0,32.228750000000005,N,Diabetes,2023-12-08,Follow-up required,Low,Medium,Low
+P1087,47.16867469879518,Male,140.0,200.0,35.4,Yes,Heart Disease,2023-11-11,Pending,Medium,Medium,Low
+P1088,65.0,MALE,140.0,180.0,40.1,Yes,Diabetes,2023-10-10,Follow-up required,High,Medium,Low
+P1089,65.0,Male,150.0,180.0,22.5,Y,Diabetes,2023-06-26,Follow-up required,High,High,Low
+P1090,35.0,MALE,137.09302325581396,180.0,32.228750000000005,Y,Diabetes,2023-04-08,Follow-up required,Low,Medium,Low
+P1091,65.0,Male,120.0,220.0,32.228750000000005,Yes,Heart Disease,2023-04-15,Checkup due,High,Low,Low
+P1092,35.0,Male,150.0,226.75,32.228750000000005,N,Diabetes,2023-04-09,Follow-up required,Low,High,Medium
+P1093,25.0,FEMALE,140.0,300.0,35.4,N,Heart Disease,2023-11-07,Checkup due,Low,Medium,High
+P1094,55.0,Male,120.0,200.0,40.1,Yes,Heart Disease,2023-01-06,Pending,High,Low,Low
+P1095,55.0,MALE,150.0,200.0,35.4,Yes,Diabetes,2023-07-16,Follow-up required,High,High,Low
+P1096,55.0,male,137.09302325581396,220.0,27.8,Y,Diabetes,2023-12-17,Follow-up required,High,Medium,Low
+P1097,65.0,Female,150.0,200.0,27.8,N,Diabetes,2023-05-13,Checkup due,High,High,Low
+P1098,25.0,MALE,137.09302325581396,180.0,40.1,Yes,Diabetes,2023-12-24,Follow-up required,Low,Medium,Low
+P1099,65.0,Male,140.0,300.0,35.4,N,Diabetes,2023-09-16,Follow-up required,High,Medium,High

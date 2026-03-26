@@ -1,0 +1,6 @@
+Smoking distribution:
+Smoker
+Yes    43
+No     20
+N      20
+Y      17
