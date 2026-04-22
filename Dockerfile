@@ -1,5 +1,5 @@
 # Use base image
-FROM python:3.12-slim@sha256:latest
+FROM python:3.12-slim
 
 # Install required Python libraries
 RUN pip install pandas numpy matplotlib seaborn scikit-learn scipy requests
